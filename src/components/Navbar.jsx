@@ -61,7 +61,7 @@ const Navbar = () => {
                     <button onClick={() => navigate('/')} className="">
                         <h1 className="text-3xl font-bold md:font-extrabold tracking-wide text-[#66e3e3e5]">
                             Gee<span className="text-white">NH</span>
-                            <span className="text-[#f5582dfe]">eaveN</span>
+                            <span className="text-[#6be3b7f2]">eaven</span>
                         </h1>
                     </button>
                 </div>

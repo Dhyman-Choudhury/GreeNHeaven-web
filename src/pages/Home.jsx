@@ -4,6 +4,7 @@ import { useLoaderData, useLocation } from 'react-router';
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import OurServices from './OurServices';
+import ContactSection from './ContactSection';
 
 const Home = () => {
     const data=useLoaderData()
@@ -17,10 +18,11 @@ const Home = () => {
     }, [location]);
 
     return (
-        <div>
+        <div className='bg-gradient-to-br from-[#8fad80] via-[#5c9673] to-[#65ad69]'>
             <ToastContainer/>
             <Banner></Banner>
             <OurServices services={data}></OurServices>
+            <ContactSection></ContactSection>
             
         </div>
     );
