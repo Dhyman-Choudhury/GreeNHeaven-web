@@ -1,5 +1,6 @@
 
 import { NavLink, useNavigate } from 'react-router';
+import logo from'../assets/logo.png'
 const Navbar = () => {
     // const { user, success, setSuccess, logout } = use(AuthContext);
     const navigate = useNavigate();
@@ -57,11 +58,11 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className='flex  items-center gap-2'>
-                    <img className='w-14' src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8qNnWDZHNOCeJgViG3-ILSCCvs7ikSXN6NA&s" alt="Logo" />
+                    <img className='w-14 h-14 rounded-full bg-teal-200 ' src={logo} alt="Logo" />
                     <button onClick={() => navigate('/')} className="">
                         <h1 className="text-3xl font-bold md:font-extrabold tracking-wide text-[#66e3e3e5]">
                             Gee<span className="text-white">NH</span>
-                            <span className="text-[#54de7ff2]">eaveN</span>
+                            <span className="text-[#f5582dfe]">eaveN</span>
                         </h1>
                     </button>
                 </div>
