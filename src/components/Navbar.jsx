@@ -11,7 +11,7 @@ const Navbar = () => {
     const location = useLocation()
 
     const handleNavigate = () => {
-        navigate('/profile')
+        navigate('/addPlants')
     }
 
     const handleLogout = () => {
@@ -29,24 +29,19 @@ const Navbar = () => {
     const links = [
         <li><NavLink className="text-bold" to='/'>Home</NavLink></li>,
         <li><NavLink className="text-bold" to='/blogs'>All Plants</NavLink></li>,
-        // <li>
-        //     {user && (
-        //        <>
-        //         <button
-        //             onClick={handleNavigate}
-        //             className={` ${location.pathname === '/addPlant' ? 'bg-blue-400 text-white' : ''}`}
-        //         >
-        //             Add Plant
-        //         </button>
-        //         <button
-        //             onClick={handleNavigate}
-        //             className={`ml-2 ${location.pathname === '/addPlant' ? 'bg-blue-400 text-white' : ''}`}
-        //         >
-        //             Add Plant
-        //         </button>
-        //        </>
-        //     )}
-        // </li>
+        <li>
+            {user && (
+               
+                <button
+                    onClick={handleNavigate}
+                    className={` ${location.pathname === '/addPlants' ? 'bg-blue-400 text-white' : ''}`}
+                >
+                    Add Plants
+                </button>
+                
+               
+            )}
+        </li>
     ]
     return (
         <div className="navbar bg-gradient-to-r from-green-600 via-green-400 to-teal-400  px-2 md:px-10 lg:px-20">

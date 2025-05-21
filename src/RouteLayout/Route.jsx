@@ -5,6 +5,9 @@ import ErrorPage from "../pages/ErrorPage";
 import AuthLayout from "../AuthLayout/AuthLayout";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
+import PrivateRoute from "../Provider/PrivateRoute";
+import AddPlants from "../pages/AddPlants";
+import Loading from "../pages/Loading";
 
 export const router = createBrowserRouter([
   {
@@ -15,8 +18,18 @@ export const router = createBrowserRouter([
       {
         index:true,
         path:'/',
-        Component:Home
-      }
+        Component:Home,
+        hydrateFallbackElement: <Loading></Loading>,
+        loader: ()=>fetch('../services.json')
+      },
+       {
+      path:'/addPlants',
+      element:(
+        <PrivateRoute>
+          <AddPlants></AddPlants>
+        </PrivateRoute>
+      )
+     }
     ]
   },
   {
@@ -30,7 +43,8 @@ export const router = createBrowserRouter([
       {
         path:'/auth/register',
         Component: Register
-      }
+      },
+    
     ]
   }
 ]);

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Tree Planting",
+    "description": "We plant trees using sustainable methods to ensure healthy growth and ecological balance.",
+    "icon": "FaTree",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/008/700/978/small_2x/people-hands-planting-small-tree-in-sunset-concept-save-earth-free-photo.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Pruning & Trimming",
+    "description": "Maintain tree health and shape with expert pruning, enhancing beauty and safety.",
+    "icon": "FaLeaf",
+    "image": "https://contentgrid.homedepot-static.com/hdus/en_US/DTCCOMNEW/Articles/how-to-trim-a-tree-2022-step-1.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Pest & Disease Control",
+    "description": "Protect trees from harmful insects and diseases using eco-friendly treatments.",
+    "icon": "FaBug",
+    "image": "https://img.freepik.com/premium-photo/garden-protection-suit-spraying-garden-plants-with-active-chemicals_1426-8984.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Soil Analysis",
+    "description": "Analyze soil health and provide natural solutions for optimal tree nourishment.",
+    "icon": "FaTint",
+    "image": "https://www.melnor.com/wp-content/uploads/2022/09/Why-Should-I-Test-My-Soil-1024x683.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Maintenance & Monitoring",
+    "description": "Ongoing care, seasonal checkups, and expert monitoring for long-term tree health.",
+    "icon": "FaTools",
+    "image": "https://i0.wp.com/utdmercury.com/wp-content/uploads/2016/07/Frank-Rodriguez5_WEB.jpg?fit=1024%2C682&ssl=1"
+  },
+  {
+    "id": 6,
+    "title": "Urban Greening Projects",
+    "description": "Design and implement green spaces in urban areas to enhance biodiversity and air quality.",
+    "icon": "FaCity",
+    "image": "https://citychangers.org/wp-content/uploads/2021/06/Oliver-Hoerzer-greenery_strategic-planning_nerea-marti-sesarino-unsplash-scaled-e1630415565406.jpg"
+  }
+]

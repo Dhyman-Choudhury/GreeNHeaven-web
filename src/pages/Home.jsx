@@ -1,10 +1,12 @@
 import React, { useEffect } from 'react';
 import Banner from '../components/Banner';
-import { useLocation } from 'react-router';
+import { useLoaderData, useLocation } from 'react-router';
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import OurServices from './OurServices';
 
 const Home = () => {
+    const data=useLoaderData()
     const location = useLocation();
 
     useEffect(() => {
@@ -18,6 +20,7 @@ const Home = () => {
         <div>
             <ToastContainer/>
             <Banner></Banner>
+            <OurServices services={data}></OurServices>
             
         </div>
     );
