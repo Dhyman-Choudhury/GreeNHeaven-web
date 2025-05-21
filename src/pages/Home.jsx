@@ -18,6 +18,7 @@ const Home = () => {
         <div>
             <ToastContainer/>
             <Banner></Banner>
+            
         </div>
     );
 };
