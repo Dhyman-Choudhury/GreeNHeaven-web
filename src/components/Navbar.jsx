@@ -1,26 +1,30 @@
 
-import { NavLink, useNavigate } from 'react-router';
+import { NavLink, useLocation, useNavigate } from 'react-router';
 import logo from'../assets/logo.png'
+import { AuthContext } from '../Provider/AuthProvider';
+import { use } from 'react';
+import { toast } from 'react-toastify';
+
 const Navbar = () => {
-    // const { user, success, setSuccess, logout } = use(AuthContext);
+    const { user, logout } = use(AuthContext);
     const navigate = useNavigate();
-    // const location = useLocation()
+    const location = useLocation()
 
-    // const handleNavigate = () => {
-    //     navigate('/profile')
-    // }
+    const handleNavigate = () => {
+        navigate('/profile')
+    }
 
-    // const handleLogout = () => {
-    //     logout()
-    //         .then(() => {
-    //             // setSuccess(null)
-    //             navigate('/')
-    //             toast.success('You logged out')
-    //         })
-    //         .catch(error => {
-    //             console.log(error)
-    //         })
-    // }
+    const handleLogout = () => {
+        logout()
+            .then(() => {
+                // setSuccess(null)
+                navigate('/')
+                toast.success('You logged out')
+            })
+            .catch(error => {
+                console.log(error)
+            })
+    }
 
     const links = [
         <li><NavLink className="text-bold" to='/'>Home</NavLink></li>,
@@ -75,11 +79,11 @@ const Navbar = () => {
             <div className="navbar-end space-x-2 relative">
 
                 <div className=''>
-                    {/* {
+                    {
                         user? <div className='text-black font-semibold'>{user.email}</div>:''
-                    } */}
+                    }
                 </div>
-                {/* {user && (
+                {user && (
                     <img
                         className="w-16 h-16 object-cover rounded-full"
                         src={user.photoURL}
@@ -89,10 +93,10 @@ const Navbar = () => {
                 )}
 
                 {
-                    user ? <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Logout</button>  : <><button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button> <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Register</button></>
-                } */}
+                    user ? <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Logout</button>  : <><button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button> <button onClick={()=>navigate('/auth/register')} className="btn rounded-full btn-primary text-white">Register</button></>
+                }
 
-             <button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button> 
+             {/* <button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button>  */}
              {/* <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Register</button> */}
             </div>
         </div>
