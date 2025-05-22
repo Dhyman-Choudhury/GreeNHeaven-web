@@ -1,33 +1,11 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { Link, useLoaderData } from 'react-router';
 
 const AllPlants = () => {
     const plants = useLoaderData()
-//   const [plants, setPlants] = useState([]);
-//   const [loading, setLoading] = useState(true);
-//   const [error, setError] = useState(null);
-
-//   useEffect(() => {
-//     fetch('https://tree-care-server.vercel.app/plants')
-//       .then(res => {
-//         if (!res.ok) throw new Error('Failed to fetch plants');
-//         return res.json();
-//       })
-//       .then(data => {
-//         setPlants(data);
-//         setLoading(false);
-//       })
-//       .catch(err => {
-//         setError(err.message);
-//         setLoading(false);
-//       });
-//   }, []);
-
-//   if (loading) return <p>Loading plants...</p>;
-//   if (error) return <p>Error: {error}</p>;
-
-  return (
-    <div className="container mx-auto p-6">
+    console.log(plants)
+    return (
+        <div className="container mx-auto p-6">
       <h1 className="text-2xl font-bold mb-6">All Plants</h1>
       <table className="min-w-full border border-gray-300">
         <thead>
@@ -61,7 +39,7 @@ const AllPlants = () => {
         </tbody>
       </table>
     </div>
-  );
+    );
 };
 
 export default AllPlants;

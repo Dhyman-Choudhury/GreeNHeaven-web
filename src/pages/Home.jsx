@@ -25,7 +25,7 @@ const Home = () => {
             <ToastContainer/>
             <Banner></Banner>
              <PlantsCards newPlants={newPlants}></PlantsCards>
-             <Suspense fallback={<Loading></Loading>}>
+             <Suspense fallback={<span className="loading loading-bars loading-xl"></span>}>
                 <OurServices></OurServices>
              </Suspense> 
             <ContactSection></ContactSection>

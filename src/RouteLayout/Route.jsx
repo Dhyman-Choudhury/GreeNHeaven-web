@@ -24,9 +24,7 @@ export const router = createBrowserRouter([
         path:'/',
         Component:Home,
         hydrateFallbackElement: <Loading></Loading>,
-        loader:()=>fetch('https://tree-care-server.vercel.app/plants')
-        
-        
+        loader:()=>fetch('https://tree-care-server.vercel.app/plants')   
       },
       {
         path:'/plantsCards',
@@ -44,7 +42,7 @@ export const router = createBrowserRouter([
      },
        {
       path:'/allPlants',
-      element:<AllPlants></AllPlants>,
+      Component:AllPlants,
        hydrateFallbackElement: <Loading></Loading>,
         loader:()=>fetch('https://tree-care-server.vercel.app/plants')
      },
