@@ -77,7 +77,7 @@ const Register = () => {
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
                 <h2 className='font-semibold text-3xl text-center'>Register your account</h2>
                 <div className="card-body">
-                    <form onSubmit={handleRegister} className="fieldset">
+                    <form onSubmit={handleRegister} className="fieldset ">
 
                         {/* name */}
                         <label className="label font-semibold text-gray-900">Name</label>

@@ -1,6 +1,10 @@
-import React from 'react';
+import React, { use } from 'react';
+const promiseData = fetch('services.json')
+.then(res=>res.json())
 
-const OurServices = ({ services }) => {
+
+const OurServices = () => {
+    const services =use(promiseData);
     console.log(services)
 
     return (

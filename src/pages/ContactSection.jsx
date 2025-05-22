@@ -4,8 +4,8 @@ export default function ContactSection() {
   return (
     <section className="from-[#d0f0c0] via-[#a8d5ba] to-[#dbe9c2] py-16" id="contact">
       <div className="max-w-6xl mx-auto px-4">
-        <h2 className="text-3xl font-bold text-green-800 text-center mb-4">Contact & Consultation</h2>
-        <p className="text-center text-gray-600 mb-12">We’re here to help! Reach out for personalized tree care advice or to schedule a consultation.</p>
+        <h2 className="text-3xl font-bold text-white text-center mb-4">Contact & Consultation</h2>
+        <p className="text-center text-gray-200 mb-12">We’re here to help! Reach out for personalized tree care advice or to schedule a consultation.</p>
 
         <div className="grid lg:grid-cols-2 gap-10">
           {/* Contact Form */}
@@ -15,7 +15,7 @@ export default function ContactSection() {
               <input type="text" placeholder="Your Name" className="w-full p-3 border border-gray-300 rounded-lg" />
               <input type="email" placeholder="Your Email" className="w-full p-3 border border-gray-300 rounded-lg" />
               <textarea placeholder="Your Message" rows="5" className="w-full p-3 border border-gray-300 rounded-lg"></textarea>
-              <button type="submit" className="bg-green-700 text-white px-6 py-3 rounded-lg hover:bg-green-800">
+              <button type="submit" className="btn btn-primary text-white px-6 py-3 rounded-lg hover:bg-green-800">
                 Send Message
               </button>
             </form>

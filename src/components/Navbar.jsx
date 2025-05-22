@@ -1,6 +1,6 @@
 
 import { NavLink, useLocation, useNavigate } from 'react-router';
-import logo from'../assets/logo.png'
+import logo from '../assets/logo.png'
 import { AuthContext } from '../Provider/AuthProvider';
 import { use } from 'react';
 import { toast } from 'react-toastify';
@@ -31,16 +31,31 @@ const Navbar = () => {
         <li><NavLink className="text-bold" to='/blogs'>All Plants</NavLink></li>,
         <li>
             {user && (
-               
-                <button
-                    onClick={handleNavigate}
-                    className={` ${location.pathname === '/addPlants' ? 'bg-blue-400 text-white' : ''}`}
-                >
-                    Add Plants
-                </button>
+
+            
+                    <button
+                        onClick={handleNavigate}
+                        className={` ${location.pathname === '/addPlants' ? 'bg-blue-400 text-white' : ''}`}
+                    >
+                        Add Plants
+                    </button>
+                    
+
                 
-               
+
             )}
+        </li>,
+        <li>
+            {
+                user&&(
+                    <button
+                        onClick={()=>navigate('/myPlants')}
+                        className={` ${location.pathname === '/myPlants' ? 'bg-blue-400 text-white' : ''}`}
+                    >
+                        My Plants
+                    </button>
+                )
+            }
         </li>
     ]
     return (
@@ -57,7 +72,7 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className='flex  items-center gap-2'>
-                    <img className='w-14 h-14 rounded-full bg-teal-200 ' src={logo} alt="Logo" />
+                    <img className='w-14 h-14 rounded-full bg-teal-50 ' src={logo} alt="Logo" />
                     <button onClick={() => navigate('/')} className="">
                         <h1 className="text-3xl font-bold md:font-extrabold tracking-wide text-[#66e3e3e5]">
                             Gee<span className="text-white">NH</span>
@@ -75,7 +90,7 @@ const Navbar = () => {
 
                 <div className=''>
                     {
-                        user? <div className='text-black font-semibold'>{user.email}</div>:''
+                        user ? <div className='text-black font-semibold'>{user.email}</div> : ''
                     }
                 </div>
                 {user && (
@@ -88,11 +103,11 @@ const Navbar = () => {
                 )}
 
                 {
-                    user ? <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Logout</button>  : <><button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button> <button onClick={()=>navigate('/auth/register')} className="btn rounded-full btn-primary text-white">Register</button></>
+                    user ? <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Logout</button> : <><button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button> <button onClick={() => navigate('/auth/register')} className="btn rounded-full btn-primary text-white">Register</button></>
                 }
 
-             {/* <button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button>  */}
-             {/* <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Register</button> */}
+                {/* <button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button>  */}
+                {/* <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Register</button> */}
             </div>
         </div>
     );
