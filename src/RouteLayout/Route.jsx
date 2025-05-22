@@ -11,6 +11,7 @@ import Loading from "../pages/Loading";
 import MyPlants from "../pages/MyPlants";
 import PlantsCards from "../pages/PlantsCards";
 import PlantsDetails from "../pages/PlantsDetails";
+import AllPlants from "../pages/AllPlants";
 
 export const router = createBrowserRouter([
   {
@@ -42,6 +43,12 @@ export const router = createBrowserRouter([
       )
      },
        {
+      path:'/allPlants',
+      element:<AllPlants></AllPlants>,
+       hydrateFallbackElement: <Loading></Loading>,
+        loader:()=>fetch('https://tree-care-server.vercel.app/plants')
+     },
+       {
       path:'/myPlants',
       element:(
         <PrivateRoute>
@@ -67,12 +74,13 @@ export const router = createBrowserRouter([
     ]
   },
    {
-        path: '/view-details/:id',
+        path: '/plantDetails/:id',
+        hydrateFallbackElement: <Loading></Loading>,
+        loader: ({params}) => fetch(`https://tree-care-server.vercel.app/plants/${params.id}`),
         element: (
             <PrivateRoute>
                 <PlantsDetails></PlantsDetails>
-            </PrivateRoute>),
-        hydrateFallbackElement: <Loading></Loading>,
-        loader: () => fetch('https://tree-care-server.vercel.app/plants')
+            </PrivateRoute>)
+        
     }
 ]);

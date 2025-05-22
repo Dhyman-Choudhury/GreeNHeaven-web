@@ -28,7 +28,7 @@ const Navbar = () => {
 
     const links = [
         <li><NavLink className="text-bold" to='/'>Home</NavLink></li>,
-        <li><NavLink className="text-bold" to='/blogs'>All Plants</NavLink></li>,
+        <li><NavLink className="text-bold" to='/allPlants'>All Plants</NavLink></li>,
         <li>
             {user && (
 

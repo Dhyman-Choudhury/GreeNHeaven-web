@@ -5,7 +5,7 @@ const promiseData = fetch('services.json')
 
 const OurServices = () => {
     const services =use(promiseData);
-    console.log(services)
+    // console.log(services)
 
     return (
         <section className="">
