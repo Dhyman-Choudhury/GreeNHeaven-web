@@ -12,73 +12,81 @@ import MyPlants from "../pages/MyPlants";
 import PlantsCards from "../pages/PlantsCards";
 import PlantsDetails from "../pages/PlantsDetails";
 import AllPlants from "../pages/AllPlants";
+import UpdatePlants from "../pages/UpdatePlants";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    Component:Root,
+    Component: Root,
     errorElement: <ErrorPage></ErrorPage>,
-    children:[
+    children: [
       {
-        index:true,
-        path:'/',
-        Component:Home,
+        index: true,
+        path: '/',
+        Component: Home,
         hydrateFallbackElement: <Loading></Loading>,
-        loader:()=>fetch('https://tree-care-server.vercel.app/plants')   
+        loader: () => fetch('https://tree-care-server.vercel.app/plants')
       },
       {
-        path:'/plantsCards',
-        Component:PlantsCards,
-        hydrateFallbackElement:<Loading></Loading>,
-        
+        path: '/plantsCards',
+        Component: PlantsCards,
+        hydrateFallbackElement: <Loading></Loading>,
+
       },
-       {
-      path:'/addPlants',
-      element:(
-        <PrivateRoute>
-          <AddPlants></AddPlants>
-        </PrivateRoute>
-      )
-     },
-       {
-      path:'/allPlants',
-      Component:AllPlants,
-       hydrateFallbackElement: <Loading></Loading>,
-        loader:()=>fetch('https://tree-care-server.vercel.app/plants')
-     },
-       {
-      path:'/myPlants',
-      element:(
-        <PrivateRoute>
-          <MyPlants></MyPlants>
-        </PrivateRoute>
-      )
-     }
+      {
+        path: '/addPlants',
+        element: (
+          <PrivateRoute>
+            <AddPlants></AddPlants>
+          </PrivateRoute>
+        )
+      },
+      {
+        path: '/allPlants',
+        Component: AllPlants,
+        hydrateFallbackElement: <Loading></Loading>,
+        loader: () => fetch('https://tree-care-server.vercel.app/plants')
+      },
+      {
+        path: '/myPlants/:email',
+        hydrateFallbackElement: <Loading />,
+        loader: ({ params }) =>
+          fetch(`https://tree-care-server.vercel.app/plants/email/${params.email}`),
+        element: (
+          <PrivateRoute>
+            <MyPlants />
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: '/updatePlants',
+        Component: UpdatePlants
+      }
     ]
   },
   {
-    path:'/auth',
-    Component:AuthLayout,
-    children:[
+    path: '/auth',
+    Component: AuthLayout,
+    children: [
       {
-        path:'/auth/login',
+        path: '/auth/login',
         Component: Login
       },
       {
-        path:'/auth/register',
+        path: '/auth/register',
         Component: Register
       },
-    
+
     ]
   },
-   {
-        path: '/plantDetails/:id',
-        hydrateFallbackElement: <Loading></Loading>,
-        loader: ({params}) => fetch(`https://tree-care-server.vercel.app/plants/${params.id}`),
-        element: (
-            <PrivateRoute>
-                <PlantsDetails></PlantsDetails>
-            </PrivateRoute>)
-        
-    }
+  {
+    path: '/plantDetails/:id',
+    hydrateFallbackElement: <Loading></Loading>,
+    loader: ({ params }) => fetch(`https://tree-care-server.vercel.app/plants/${params.id}`),
+    element: (
+      <PrivateRoute>
+        <PlantsDetails></PlantsDetails>
+      </PrivateRoute>)
+
+  }
 ]);

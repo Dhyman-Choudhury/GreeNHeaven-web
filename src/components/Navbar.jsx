@@ -31,25 +31,18 @@ const Navbar = () => {
         <li><NavLink className="text-bold" to='/allPlants'>All Plants</NavLink></li>,
         <li>
             {user && (
-
-            
                     <button
                         onClick={handleNavigate}
-                        className={` ${location.pathname === '/addPlants' ? 'bg-blue-400 text-white' : ''}`}
+                        className={`${location.pathname === '/addPlants' ? 'bg-blue-400 text-white' : ''}`}
                     >
                         Add Plants
-                    </button>
-                    
-
-                
-
+                    </button>    
             )}
         </li>,
         <li>
-            {
-                user&&(
+            { user&&(
                     <button
-                        onClick={()=>navigate('/myPlants')}
+                        onClick={()=>navigate(`/myPlants/${user.email}`)}
                         className={` ${location.pathname === '/myPlants' ? 'bg-blue-400 text-white' : ''}`}
                     >
                         My Plants

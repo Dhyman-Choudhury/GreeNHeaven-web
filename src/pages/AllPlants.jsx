@@ -2,10 +2,10 @@ import React from 'react';
 import { Link, useLoaderData } from 'react-router';
 
 const AllPlants = () => {
-    const plants = useLoaderData()
-    console.log(plants)
+    const newPlants = useLoaderData()
+    const plants = [...newPlants].sort((a, b) => new Date(a.nextWatered) - new Date(b.nextWatered));
     return (
-        <div className="container mx-auto p-6">
+        <div className="container mx-auto p-6 min-h-[calc(100vh-340px)]">
       <h1 className="text-2xl font-bold mb-6">All Plants</h1>
       <table className="min-w-full border border-gray-300">
         <thead>
@@ -13,6 +13,7 @@ const AllPlants = () => {
             <th className="border px-4 py-2 text-left">Plant Name</th>
             <th className="border px-4 py-2 text-left">Category</th>
             <th className="border px-4 py-2 text-left">Watering Frequency</th>
+            <th className="border px-4 py-2 text-left">Next Watered Date</th>
             <th className="border px-4 py-2">Actions</th>
           </tr>
         </thead>
@@ -22,6 +23,7 @@ const AllPlants = () => {
               <td className="border px-4 py-2">{plant.plant}</td>
               <td className="border px-4 py-2">{plant.category}</td>
               <td className="border px-4 py-2">{plant.watering}</td>
+              <td className="border px-4 py-2">{plant.nextWatered}</td>
               <td className="border px-4 py-2 text-center">
                 <Link to={`/plantDetails/${plant._id}`}>
                   <button className="bg-green-500 text-white px-3 py-1 rounded hover:bg-green-600">
