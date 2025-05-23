@@ -6,41 +6,52 @@ import { AuthContext } from '../Provider/AuthProvider';
 
 
 const Footer = () => {
-    const navigate =useNavigate()
-    const {user}=use(AuthContext)
-    const handleNavigate=()=>{
-             navigate('/profile')
-    }
-     const links = [
-            <li><NavLink className="text-bold p-2 rounded-lg" to='/'>Home</NavLink></li>,
-            <li><NavLink className="text-bold p-2 rounded-lg" to='/blogs'>Travel Blogs</NavLink></li>,
-            <li>
-            {user && (
-                <button
-                    onClick={handleNavigate}
-                    className={` ${location.pathname === '/profile' ? 'bg-blue-400 text-white' : ''
-                        }`}
-                >
-                    My Profile
-                </button>
-            )}
-        </li>
-        ]
+  const navigate = useNavigate()
+  const { user } = use(AuthContext)
+  const handleNavigate = () => {
+    navigate('/addPlants')
+  }
+  const links = [
+    <li><NavLink className="text-bold p-2 rounded-lg" to='/'>Home</NavLink></li>,
+    <li><NavLink className="text-bold p-2 rounded-lg" to='/allPlants'>All Plants</NavLink></li>,
+    <li>
+      {user && (
+        <button
+          onClick={handleNavigate}
+          className={` ${location.pathname === '/addPlants' ? 'bg-[#e55039] text-white' : ''
+            }`}
+        >
+          Add Plants
+        </button>
+      )}
+    </li>,
+    <li>
+      {user && (
+        <button
+          onClick={() => navigate(`/myPlants/${user.email}`)}
+          className={` ${location.pathname.startsWith('/myPlants') ? 'bg-[#e55039] text-white' : ''}`}
+        >
+          My Plants
+        </button>
+      )}
+    </li>
+
+  ]
   return (
     <footer className="bg-gradient-to-r from-green-800 via-emerald-700 to-green-800  text-white py-10 ">
       <div className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-5">
 
         {/* Company Info */}
         <div>
-         <div className='flex  items-center gap-2'>
-                            <img className='w-14' src={logo} alt="Logo" />
-                            <button onClick={() => navigate('/')} className="">
-                                <h1 className="text-3xl font-extrabold tracking-wide text-[#66e3e3e5]">
-                                    Gree<span className="text-white">NH</span>
-                                    <span className="text-[#54de7ff2]">eaven</span>
-                                </h1>
-                            </button>
-                        </div>
+          <div className='flex  items-center gap-2'>
+            <img className='w-14' src={logo} alt="Logo" />
+            <button onClick={() => navigate('/')} className="">
+              <h1 className="text-3xl font-extrabold tracking-wide text-[#66e3e3e5]">
+                Gree<span className="text-white">NH</span>
+                <span className="text-[#54de7ff2]">eaven</span>
+              </h1>
+            </button>
+          </div>
           <p className="text-sm">Nurture nature with ease – tree care begins with GreeNHeaven.</p>
         </div>
 
@@ -57,7 +68,7 @@ const Footer = () => {
         <div>
           <h2 className="text-xl font-bold mb-2">Routes</h2>
           <ul className="space-y-2 text-sm ">
-          {links}
+            {links}
           </ul>
         </div>
 

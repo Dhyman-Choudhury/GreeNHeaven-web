@@ -5,7 +5,7 @@ const AllPlants = () => {
     const newPlants = useLoaderData()
     const plants = [...newPlants].sort((a, b) => new Date(a.nextWatered) - new Date(b.nextWatered));
     return (
-        <div className="container mx-auto p-6 min-h-[calc(100vh-340px)]">
+        <div className="container mx-auto p-6 min-h-[calc(100vh-340px)] bg-green-100">
       <h1 className="text-2xl font-bold mb-6">All Plants</h1>
       <table className="min-w-full border border-gray-300">
         <thead>
@@ -19,7 +19,7 @@ const AllPlants = () => {
         </thead>
         <tbody>
           {plants.map((plant) => (
-            <tr key={plant._id} className="hover:bg-green-50">
+            <tr key={plant._id} className="hover:bg-green-800 hover:text-white">
               <td className="border px-4 py-2">{plant.plant}</td>
               <td className="border px-4 py-2">{plant.category}</td>
               <td className="border px-4 py-2">{plant.watering}</td>

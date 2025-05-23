@@ -30,7 +30,7 @@ const Login = () => {
                 // setSuccess(user)
                 // { state: { message: 'You registered successfully' } }
 
-                const from = location.state?.from || '/';
+                const from = `${location.state?location.state : '/'}`;
 
                 navigate(from, { state: { message: 'You logged in successfully' } });
 

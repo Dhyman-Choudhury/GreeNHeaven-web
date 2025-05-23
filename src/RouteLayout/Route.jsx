@@ -59,7 +59,10 @@ export const router = createBrowserRouter([
         ),
       },
       {
-        path: '/updatePlants',
+        path: '/updatePlants/:id',
+         hydrateFallbackElement: <Loading />,
+        loader: ({ params }) =>
+          fetch(`https://tree-care-server.vercel.app/plants/${params.id}`),
         Component: UpdatePlants
       }
     ]

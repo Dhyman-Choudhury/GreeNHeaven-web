@@ -17,7 +17,7 @@ const PlantsDetails = () => {
                     <img
                         src={event.photo}
                         alt={event.plant}
-                        className="object-cover rounded-xl w-full h-1/2"
+                        className="object-cover rounded-xl "
                     />
                     
                     {/* Content Section */}

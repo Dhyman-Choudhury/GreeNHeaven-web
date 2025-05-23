@@ -1,11 +1,45 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { FaEye, FaPen } from 'react-icons/fa';
 import { MdDelete } from 'react-icons/md';
 import { Link, useLoaderData } from 'react-router';
+import Swal from 'sweetalert2';
 
 const MyPlants = () => {
-    const data = useLoaderData();
-    console.log(data)
+    const initialData = useLoaderData();
+    const [data, setData] = useState(initialData)
+
+    const handleDelete = id => {
+
+        Swal.fire({
+            title: "Are you sure?",
+            text: "You won't be able to revert this!",
+            icon: "warning",
+            showCancelButton: true,
+            confirmButtonColor: "#3085d6",
+            cancelButtonColor: "#d33",
+            confirmButtonText: "Yes, delete it!"
+        }).then((result) => {
+            if (result.isConfirmed) {
+                fetch(`https://tree-care-server.vercel.app/plants/email/${id}`, {
+                    method: 'DELETE'
+                })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data.deletedCount) {
+                            Swal.fire({
+                                title: "Deleted!",
+                                text: "Your file has been deleted.",
+                                icon: "success"
+                            });
+                            const remainingPlants = data.filter(plant => plant._id !==id)
+                            setData(remainingPlants);
+                        }
+                    })
+
+            }
+        });
+
+    }
 
 
     return (
@@ -36,8 +70,8 @@ const MyPlants = () => {
                         <div className="my-5 ">
                             <div className="join join-vertical space-y-1">
                                 {/* <Link to={`//${_id}`}><button className="p-3 rounded-lg bg-[#6F4E37] text-white"><FaEye size={22} /></button></Link> */}
-                                <Link to={`/updatePlants`}><button className="p-3 rounded-lg bg-gray-700 text-white"><FaPen size={20} /></button></Link>
-                                {/* <button onClick={() => handleDelete(_id)} className="p-3 rounded-lg bg-red-500 text-white"><MdDelete size={22} /></button> */}
+                                <Link to={`/updatePlants/${event._id}`}><button className="p-3 rounded-lg bg-gray-700 text-white"><FaPen size={20} /></button></Link>
+                                <button onClick={() => handleDelete(event._id)} className="p-3 rounded-lg bg-red-500 text-white"><MdDelete size={22} /></button>
 
                             </div>
                         </div>
