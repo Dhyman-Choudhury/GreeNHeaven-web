@@ -1,10 +1,14 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { FaEye, FaPen } from 'react-icons/fa';
 import { MdDelete } from 'react-icons/md';
 import { Link, useLoaderData } from 'react-router';
 import Swal from 'sweetalert2';
 
 const MyPlants = () => {
+
+      useEffect(() => {
+            document.title = "MyPlants | GreeNHeaveN"
+        }, [])
     const initialData = useLoaderData();
     const [data, setData] = useState(initialData)
 

@@ -10,6 +10,10 @@ import Loading from './Loading';
 
 
 const Home = () => {
+
+      useEffect(() => {
+            document.title = "Home | GreeNHeaveN"
+        }, [])
     const newPlants=useLoaderData()
     const location = useLocation();
 

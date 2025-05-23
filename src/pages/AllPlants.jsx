@@ -1,7 +1,10 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Link, useLoaderData } from 'react-router';
 
 const AllPlants = () => {
+    useEffect(() => {
+          document.title = "All Plants | GreeNHeaveN"
+      }, [])
     const newPlants = useLoaderData()
     const plants = [...newPlants].sort((a, b) => new Date(a.nextWatered) - new Date(b.nextWatered));
     return (

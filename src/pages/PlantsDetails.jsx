@@ -1,9 +1,13 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useLoaderData, useParams } from 'react-router';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
 const PlantsDetails = () => {
+
+      useEffect (() => {
+            document.title = "Plant Details | GreeNHeaveN"
+        }, [])
     // const {id}=useParams()
     const event = useLoaderData();
     // const event = data.filter(plant => plant._id === id)

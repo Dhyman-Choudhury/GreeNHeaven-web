@@ -1,12 +1,33 @@
-# React + Vite
+# Project Name: [GreenHeaven Tree Care]
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live URL
+(https://trees-care-app.web.app/)
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Purpose
+**GreenHeaven** is a comprehensive tree care platform dedicated to promoting healthy, sustainable landscapes. It allows users to explore expert tree maintenance tips, schedule professional arborist services, and stay informed about eco-friendly practices. Featuring a clean UI, user authentication, and a responsive layout, GreenHeaven is built with modern React tools to ensure a seamless experience for homeowners, gardeners, and nature enthusiasts alike.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+##  Key Features
+-  **Routing** with React Router DOM
+-  UI styling using **Tailwind CSS** and **DaisyUI**
+-  Toast notifications with **React Toastify** and **SweetAlert2**
+-  Firebase-based **user authentication**
+-  Icon integration with **React Icons**
+-  Interactive **image slider with Swiper.js**
+-  Animated counters using **React CountUp**
+-  **Vite** for blazing-fast development and build process
+-  Fully **responsive design**
+-  **Live deployed** via Netlify
+
+##  NPM Packages Used
+- **React** – Frontend UI library
+- **React Router** – For routing and navigation between pages
+- **React Toastify** – To display toast notifications easily
+- **Tailwind CSS** – Utility-first CSS framework for rapid UI development
+- **DaisyUI** – Prebuilt UI components on top of Tailwind CSS
+- **React Icons** – Popular icons library for React apps
+- **Firebase** – For authentication and backend services
+- **SweetAlert2** – For attractive popup alert messages
+

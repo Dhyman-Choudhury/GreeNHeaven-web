@@ -6,6 +6,10 @@ import { toast, ToastContainer } from 'react-toastify';
 
 
 const AddPlants = () => {
+
+      useEffect(() => {
+            document.title = "Add Plants | GreeNHeaveN"
+        }, [])
     const { user } = useContext(AuthContext);
     const [dateTime, setDateTime] = useState("");
 

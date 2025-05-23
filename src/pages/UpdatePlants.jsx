@@ -5,6 +5,10 @@ import Swal from 'sweetalert2';
 
 
 const UpdatePlants = () => {
+
+      useEffect(() => {
+            document.title = "Update | GreeNHeaveN"
+        }, [])
     const { user } = use(AuthContext); 
     
     const [dateTime, setDateTime] = useState("");
