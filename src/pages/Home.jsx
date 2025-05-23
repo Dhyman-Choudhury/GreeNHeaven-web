@@ -7,6 +7,9 @@ import OurServices from './OurServices';
 import ContactSection from './ContactSection';
 import PlantsCards from './PlantsCards';
 import Loading from './Loading';
+import MyAnimation from './MyAnimation';
+import MyComponent from './MyComponent';
+
 
 
 const Home = () => {
@@ -29,6 +32,8 @@ const Home = () => {
             <ToastContainer/>
             <Banner></Banner>
              <PlantsCards newPlants={newPlants}></PlantsCards>
+             <MyComponent></MyComponent>
+             <MyAnimation></MyAnimation>
              <Suspense fallback={<span className="loading loading-bars loading-xl"></span>}>
                 <OurServices></OurServices>
              </Suspense> 
