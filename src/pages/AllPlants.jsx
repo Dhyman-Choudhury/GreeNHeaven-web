@@ -8,11 +8,11 @@ const AllPlants = () => {
     const newPlants = useLoaderData()
     const plants = [...newPlants].sort((a, b) => new Date(a.nextWatered) - new Date(b.nextWatered));
     return (
-        <div className="container mx-auto p-6 min-h-[calc(100vh-340px)] bg-green-100">
+        <div className="container mx-auto p-6 min-h-[calc(100vh-340px)] bg-base-100">
       <h1 className="text-2xl font-bold mb-6">All Plants</h1>
       <table className="min-w-full border border-gray-300">
         <thead>
-          <tr className="bg-green-100">
+          <tr className="bg-base-100">
             <th className="border px-4 py-2 text-left">Plant Name</th>
             <th className="border px-4 py-2 text-left">Category</th>
             <th className="border px-4 py-2 text-left">Watering Frequency</th>

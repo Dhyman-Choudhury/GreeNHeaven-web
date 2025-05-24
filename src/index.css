@@ -1,6 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 @import "tailwindcss";
 @plugin "daisyui";
-@plugin "daisyui/theme" {
+/* @plugin "daisyui/theme" {
   name: "light";
   default: true;
   --color-primary: #32CD32;
@@ -8,7 +11,7 @@
   --color-base-200: #F3F3F3;
   --color-base-300: #E7E7E7;
   --color-accent: #706F6F;
-} 
+}  */
 
 .active{
   background-color:#e55039 ; 
@@ -25,4 +28,8 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   max-width: 250px;
   text-align: center;
+}
+body{
+  default: true;
+  --color-primary: #32CD32;
 }

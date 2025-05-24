@@ -18,7 +18,7 @@ const OurServices = () => {
                     {services.map((service, index) => (
                         <div
                             key={index}
-                            className="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition"
+                            className="bg-base-100 p-6 rounded-2xl shadow-md hover:shadow-xl transition"
                         >
                             <div className="mb-4 ">
                                 <img className='rounded-lg' src={service.image} alt="" />

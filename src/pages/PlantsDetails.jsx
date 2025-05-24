@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useLoaderData, useParams } from 'react-router';
+import { useLoaderData} from 'react-router';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -15,13 +15,13 @@ const PlantsDetails = () => {
     return (
         <div>
             <Navbar></Navbar>
-            <div className='py-10 bg-teal-50'>
+            <div className='py-10 bg-base-100'>
                 <div className=" w-11/12 mx-auto flex flex-col gap-5 lg:flex-row  lg:gap-10 bg-green-300 shadow-md rounded-xl overflow-hidden p-5">
                     {/* Image Section */}
                     <img
                         src={event.photo}
                         alt={event.plant}
-                        className="object-cover rounded-xl "
+                        className="rounded-xl "
                     />
                     
                     {/* Content Section */}

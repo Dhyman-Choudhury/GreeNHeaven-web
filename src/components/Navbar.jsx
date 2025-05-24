@@ -52,7 +52,7 @@ const Navbar = () => {
 
     ]
     return (
-        <div className="navbar bg-gradient-to-r from-green-600 via-green-400 to-teal-400  px-2 md:px-10 lg:px-20">
+        <div className="navbar  bg-gradient-to-r from-green-600 via-green-400 to-teal-400  px-2 md:px-10 lg:px-20">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

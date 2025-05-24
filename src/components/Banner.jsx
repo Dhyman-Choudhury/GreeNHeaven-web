@@ -2,7 +2,7 @@ import React from 'react';
 
 const Banner = () => {
     return (
-        <div className="carousel w-full  h-[80vh]">
+        <div className="carousel w-full  h-[80vh] ">
             
             <div id="slide1" className="carousel-item relative w-full bg-cover  bg-center" style={{ backgroundImage: "url('https://www.checkbook.org/V2/graphics/articles/Tree-Care/1024/planting-tree.jpg')" }}>
                 <div className="absolute inset-0 flex flex-col justify-center items-center text-center px-4">

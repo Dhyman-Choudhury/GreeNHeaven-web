@@ -2,19 +2,19 @@ import { FaPhone, FaEnvelope, FaFacebook, FaInstagram, FaMapMarkerAlt, FaClock }
 
 export default function ContactSection() {
   return (
-    <section className="from-[#d0f0c0] via-[#a8d5ba] to-[#dbe9c2] py-16" id="contact">
+    <section className=" py-16" id="contact">
       <div className="max-w-6xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-white text-center mb-4">Contact & Consultation</h2>
         <p className="text-center text-gray-200 mb-12">We’re here to help! Reach out for personalized tree care advice or to schedule a consultation.</p>
 
         <div className="grid lg:grid-cols-2 gap-10">
           {/* Contact Form */}
-          <div className="bg-white p-8 rounded-2xl shadow-md">
+          <div className="bg-base-100 p-8 rounded-2xl shadow-md">
             <h3 className="text-xl font-semibold text-green-700 mb-4">Send Us a Message</h3>
             <form className="space-y-4">
-              <input type="text" placeholder="Your Name" className="w-full p-3 border border-gray-300 rounded-lg" />
-              <input type="email" placeholder="Your Email" className="w-full p-3 border border-gray-300 rounded-lg" />
-              <textarea placeholder="Your Message" rows="5" className="w-full p-3 border border-gray-300 rounded-lg"></textarea>
+              <input type="text" placeholder="Your Name" className="w-full bg-base-100 p-3 border border-gray-300 rounded-lg" />
+              <input type="email" placeholder="Your Email" className="w-full bg-base-100 p-3 border border-gray-300 rounded-lg" />
+              <textarea placeholder="Your Message" rows="5" className="w-full bg-base-100 p-3 border border-gray-300 rounded-lg"></textarea>
               <button type="submit" className="btn btn-primary text-white px-6 py-3 rounded-lg hover:bg-green-800">
                 Send Message
               </button>
@@ -24,30 +24,30 @@ export default function ContactSection() {
           {/* Info & Map */}
           <div className="space-y-6">
             {/* Contact Info */}
-            <div className="bg-white p-6 rounded-2xl shadow-md">
+            <div className="bg-base-100 p-6 rounded-2xl shadow-md">
               <h4 className="text-lg font-bold text-green-700 mb-4">Contact Information</h4>
-              <div className="flex items-center mb-3 text-gray-700">
+              <div className="flex items-center mb-3 text-gray-500">
                 <FaPhone className="mr-2 text-green-700" /> <span>+880 1234 567 890</span>
               </div>
-              <div className="flex items-center mb-3 text-gray-700">
+              <div className="flex items-center mb-3 text-gray-500">
                 <FaEnvelope className="mr-2 text-green-700" /> <span>info@greenheaven.com</span>
               </div>
-              <div className="flex items-center mb-3 text-gray-700">
+              <div className="flex items-center mb-3 text-gray-500">
                 <FaFacebook className="mr-2 text-green-700" /> <span>/greenheaven</span>
               </div>
-              <div className="flex items-center mb-3 text-gray-700">
+              <div className="flex items-center mb-3 text-gray-500">
                 <FaInstagram className="mr-2 text-green-700" /> <span>@greenheaven.trees</span>
               </div>
             </div>
 
             {/* Office Hours */}
-            <div className="bg-white p-6 rounded-2xl shadow-md">
+            <div className="bg-base-100 p-6 rounded-2xl shadow-md">
               <h4 className="text-lg font-bold text-green-700 mb-4">Office Hours</h4>
-              <div className="flex items-center text-gray-700">
+              <div className="flex items-center text-gray-500">
                 <FaClock className="mr-2 text-green-700" />
-                <span>Sun–Thu: 9:00 AM – 6:00 PM</span>
+                <span className="text-gray-500">Sun–Thu: 9:00 AM – 6:00 PM</span>
               </div>
-              <div className="text-gray-700 pl-6">Friday–Saturday: Closed</div>
+              <div className="text-gray-500 pl-6">Friday–Saturday: Closed</div>
             </div>
 
             {/* Map */}
