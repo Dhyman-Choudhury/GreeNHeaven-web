@@ -1,21 +1,33 @@
 import React, { useEffect } from 'react';
-import { useLoaderData} from 'react-router';
+import { useLoaderData, useLocation} from 'react-router';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import { toast, ToastContainer } from 'react-toastify';
 
 const PlantsDetails = () => {
+
+    const event = useLoaderData();
 
       useEffect (() => {
             document.title = "Plant Details | GreeNHeaveN"
         }, [])
+
+        const location = useLocation();
+        
+            useEffect(() => {
+                if (location.state?.message) {
+                    toast.success(location.state.message);
+                    window.history.replaceState({}, document.title);
+                }
+            }, [location]);
     // const {id}=useParams()
-    const event = useLoaderData();
     // const event = data.filter(plant => plant._id === id)
     
     return (
         <div>
             <Navbar></Navbar>
             <div className='py-10 bg-base-100'>
+                <ToastContainer/>
                 <div className=" w-11/12 mx-auto flex flex-col gap-5 lg:flex-row  lg:gap-10 bg-green-300 shadow-md rounded-xl overflow-hidden p-5">
                     {/* Image Section */}
                     <div className='w-1/2'>

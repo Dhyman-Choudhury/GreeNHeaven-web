@@ -30,4 +30,6 @@
 - **React Icons** – Popular icons library for React apps
 - **Firebase** – For authentication and backend services
 - **SweetAlert2** – For attractive popup alert messages
+- **Lottie React** – For attractive animation
+- **React Tooltip** – For attractive hover
 
