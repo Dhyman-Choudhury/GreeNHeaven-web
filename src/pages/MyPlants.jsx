@@ -47,7 +47,7 @@ const MyPlants = () => {
 
 
     return (
-        <div className='min-h-[calc(100vh-340px)] bg-green-100'>
+        <div className='min-h-[calc(100vh-340px)] bg-base-100'>
             <div className=' grid grid-cols-1 lg:grid-cols-2 gap-5 w-10/12 mx-auto py-10'>
                 {
                     data.map(event => (<div key={event._id} className="flex justify-around bg-green-200 rounded-lg p-5">

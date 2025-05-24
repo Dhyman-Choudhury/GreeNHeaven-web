@@ -14,6 +14,7 @@ import PlantsDetails from "../pages/PlantsDetails";
 import AllPlants from "../pages/AllPlants";
 import UpdatePlants from "../pages/UpdatePlants";
 
+
 export const router = createBrowserRouter([
   {
     path: "/",
@@ -79,6 +80,7 @@ export const router = createBrowserRouter([
         path: '/auth/register',
         Component: Register
       },
+     
 
     ]
   },

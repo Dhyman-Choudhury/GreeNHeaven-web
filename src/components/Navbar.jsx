@@ -4,6 +4,7 @@ import logo from '../assets/logo.png'
 import { AuthContext } from '../Provider/AuthProvider';
 import { use } from 'react';
 import { toast } from 'react-toastify';
+import ThemeToggle from '../pages/ThemeToggle';
 
 const Navbar = () => {
     const { user, logout } = use(AuthContext);
@@ -81,6 +82,7 @@ const Navbar = () => {
             </div>
             <div className="navbar-end space-x-2 relative">
 
+
                 <div className=''>
                     {
                         user ? <div className='text-black font-semibold'>{user.email}</div> : ''
@@ -101,6 +103,7 @@ const Navbar = () => {
 
                 {/* <button onClick={() => navigate('/auth/login')} className="btn rounded-full btn-primary text-white">Login</button>  */}
                 {/* <button onClick={handleLogout} className="btn rounded-full btn-primary text-white">Register</button> */}
+                <ThemeToggle></ThemeToggle>
             </div>
         </div>
     );

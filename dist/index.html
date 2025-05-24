@@ -5,8 +5,21 @@
     <link rel="icon" type="image/svg+xml" href="/assets/logo-CGU91X3v.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GreeNHeaveN</title>
-    <script type="module" crossorigin src="/assets/index-BMqAt_QG.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DwH9sLA3.css">
+
+    <!-- Optional: Add this script to enable user's preferred theme before page loads -->
+    <script>
+      if (
+        localStorage.getItem('theme') === 'dark' ||
+        (!localStorage.getItem('theme') &&
+          window.matchMedia('(prefers-color-scheme: dark)').matches)
+      ) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-DArxMnFG.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-MZ8H2H6t.css">
   </head>
   <body>
     <div id="root"></div>

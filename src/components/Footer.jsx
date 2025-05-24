@@ -44,7 +44,7 @@ const Footer = () => {
         {/* Company Info */}
         <div>
           <div className='flex  items-center gap-2'>
-            <img className='w-14' src={logo} alt="Logo" />
+            <img className='w-14 h-14 rounded-full bg-teal-50' src={logo} alt="Logo" />
             <button onClick={() => navigate('/')} className="">
               <h1 className="text-3xl font-extrabold tracking-wide text-[#66e3e3e5]">
                 Gree<span className="text-white">NH</span>

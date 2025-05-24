@@ -11,21 +11,23 @@ const PlantsDetails = () => {
     // const {id}=useParams()
     const event = useLoaderData();
     // const event = data.filter(plant => plant._id === id)
-    console.log(event)
+    
     return (
         <div>
             <Navbar></Navbar>
             <div className='py-10 bg-base-100'>
                 <div className=" w-11/12 mx-auto flex flex-col gap-5 lg:flex-row  lg:gap-10 bg-green-300 shadow-md rounded-xl overflow-hidden p-5">
                     {/* Image Section */}
-                    <img
+                    <div className='w-1/2'>
+                        <img
                         src={event.photo}
                         alt={event.plant}
-                        className="rounded-xl "
+                        className="rounded-xl  "
                     />
+                    </div>
                     
                     {/* Content Section */}
-                    <div className="p-5">
+                    <div className="p-5 w-1/2">
                         <h2 className="text-xl font-bold text-gray-900 mb-1">{event.plant}</h2>
                         <p className="text-sm  text-gray-700"><span className='font-semibold text-gray-900'>Category:</span> {event.category}</p>
                         <p className="text-sm text-gray-700 "><span className='font-semibold text-gray-900'>Description:</span> {event.description}</p>

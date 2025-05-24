@@ -48,7 +48,8 @@ const Register = () => {
 
                     })
                     .catch(error => {
-                        console.log(error)
+                        const errorMessage=error.message
+                        toast(errorMessage)
                         setUser(user);
                     })
             })
